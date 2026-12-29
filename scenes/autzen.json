@@ -1,0 +1,60 @@
+{
+  "name": "autzen",
+  "width": 1920,
+  "height": 1080,
+  "fovY": 60,
+  "near": 1.0,
+  "far": 20000,
+  "camera": [
+    {
+      "eye": [
+        0,
+        3400,
+        3600
+      ],
+      "target": [
+        0,
+        0,
+        300
+      ]
+    },
+    {
+      "eye": [
+        -1200,
+        1500,
+        1900
+      ],
+      "target": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "eye": [
+        -900,
+        450,
+        900
+      ],
+      "target": [
+        0,
+        60,
+        0
+      ]
+    }
+  ],
+  "warmupFrames": 300,
+  "frames": 1200,
+  "pictures": [
+    0.0,
+    0.4,
+    1.0
+  ],
+  "points": "models/Autzen/autzen-classified.copc.laz",
+  "center": [
+    637290.76,
+    851209.905,
+    406.14
+  ],
+  "pointSize": 2
+}

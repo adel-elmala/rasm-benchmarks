@@ -1,0 +1,15 @@
+engines/
+models/
+build/
+build-*/
+results/*
+!results/runs/
+!results/why.json
+results/runs/*/*/log.txt
+programs/bevy/target/
+experiments/
+node_modules/
+__pycache__/
+.DS_Store
+results/runs/*/*/*.png
+scenes/why.json

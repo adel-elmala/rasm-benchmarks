@@ -1,0 +1,1 @@
+{"engine": "three.js", "version": "188 (WebGPU, Chrome/159.0.0.0)", "note": "cascades 4, draws 6", "frames": 600, "gpuMs": [], "wallMsPerFrame": 1.3043333333233993, "processCpuMsPerFrame": null, "threadCpuMsPerFrame": 0.32849999994039536, "loadMs": 291.6000000089407, "memoryMiB": 992.0597839355469}

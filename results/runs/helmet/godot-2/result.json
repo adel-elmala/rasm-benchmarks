@@ -1,0 +1,1 @@
+{"engine": "Godot", "frames": 1200.0, "gpuMs": [], "loadMs": 1095.73598046875, "note": "6 draws, 83774 triangles, 167548 in the shadow maps", "processCpuMsPerFrame": 0.358333333333333, "threadCpuMsPerFrame": null, "version": "4.8-stable (official) (metal)", "wallMsPerFrame": 0.691596666666667, "memoryMiB": 1099.6732482910156}

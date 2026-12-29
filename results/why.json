@@ -1,0 +1,49 @@
+{
+ "helmet, no shadows": {
+  "rasm": 0.281,
+  "filament": 0.561,
+  "three": 0.398
+ },
+ "helmet, shadow maps of 256": {
+  "rasm": 0.536,
+  "filament": 0.636
+ },
+ "sponza, no shadows": {
+  "rasm": 0.748,
+  "filament": 0.683,
+  "three": 0.669
+ },
+ "bistro, no shadows": {
+  "rasm": 2.359,
+  "filament": 2.196,
+  "godot": 4.288
+ },
+ "lights-10, no lights": {
+  "rasm": 0.746,
+  "filament": 0.67,
+  "three": 0.735,
+  "babylon": 0.68
+ },
+ "objects-1000, settings": {
+  "rasm": 1.194,
+  "rasm-no-occlusion": 1.188,
+  "rasm-lod-error-2": 1.044,
+  "rasm-both": 1.04
+ },
+ "objects-10000, settings": {
+  "rasm": 2.529,
+  "rasm-no-occlusion": 2.297,
+  "rasm-lod-error-2": 2.176,
+  "rasm-both": 1.955
+ },
+ "bistro, all opaque": {
+  "rasm": 4.741,
+  "filament": 5.426,
+  "godot": 4.549
+ },
+ "bistro, all opaque, no shadows": {
+  "rasm": 1.886,
+  "filament": 1.848,
+  "godot": 3.68
+ }
+}

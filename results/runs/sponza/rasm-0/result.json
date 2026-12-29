@@ -1,0 +1,1 @@
+{"engine": "RASM", "frames": 1200, "gpuMs": [], "loadMs": 271.70068359375, "note": "no timers", "processCpuMsPerFrame": 0.2708966666666667, "threadCpuMsPerFrame": 0.13378118083333335, "version": "0.3.0 (Metal 4)", "wallMsPerFrame": 1.4677893408387899, "memoryMiB": 1670.9233169555664}

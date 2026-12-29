@@ -1,0 +1,1 @@
+{"engine": "Bevy", "frames": 600, "gpuMs": [], "loadMs": 397.1240234375, "note": "103 meshes", "processCpuMsPerFrame": 5.145734999999999, "threadCpuMsPerFrame": 0.5224211799999999, "version": "0.20.1 (wgpu, Metal)", "wallMsPerFrame": 2.5599156949999995, "memoryMiB": 1365.6579208374023}

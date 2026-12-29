@@ -1,0 +1,7 @@
+build-web/rasm_bench.js
+build-web/rasm_bench.wasm
+build-web/shaders.wgsl.rpak
+models/Autzen/autzen-classified.copc.laz
+programs/rasm-web/index.html
+programs/web.js
+scenes/autzen.json

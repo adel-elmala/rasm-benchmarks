@@ -1,0 +1,27 @@
+; The benchmark's project: only settings and bench.gd, which makes the scene when it runs.
+config_version=5
+
+[application]
+
+config/name="godot_bench"
+run/main_scene="res://bench.tscn"
+run/max_fps=0
+
+[display]
+
+window/size/viewport_width=320
+window/size/viewport_height=180
+; Godot draws nothing, and sleeps 6.9 ms a frame, while its window is covered
+window/size/always_on_top=true
+window/vsync/vsync_mode=0
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+rendering_device/driver.macos="metal"
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/16_bits=false
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1
+limits/cluster_builder/max_clustered_elements=1024
+textures/default_filters/anisotropic_filtering_level=3
+anti_aliasing/quality/msaa_3d=0

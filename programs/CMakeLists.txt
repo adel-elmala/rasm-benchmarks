@@ -1,0 +1,22 @@
+cmake_minimum_required(VERSION 3.28)
+project(rasm_benchmarks LANGUAGES C CXX OBJCXX)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_OSX_DEPLOYMENT_TARGET 26.0)
+set(ENGINES "${CMAKE_CURRENT_SOURCE_DIR}/../engines")
+find_package(glm CONFIG REQUIRED)
+find_package(nlohmann_json CONFIG REQUIRED)
+find_package(rasm CONFIG REQUIRED PATHS "${ENGINES}/rasm" NO_DEFAULT_PATH)
+find_path(STB_INCLUDE stb_image.h REQUIRED)
+
+add_executable(rasm_bench rasm/main.cpp)
+target_link_libraries(rasm_bench PRIVATE rasm::rasm nlohmann_json::nlohmann_json glm::glm)
+target_compile_definitions(rasm_bench PRIVATE RASM_SHADERS="${rasm_DIR}/../../../share/rasm/shaders" RASM_BENCH_VERSION="${rasm_VERSION}")   # of the version it links
+
+set(FILAMENT "${ENGINES}/filament/filament")
+add_executable(filament_bench filament/main.cpp)
+target_include_directories(filament_bench PRIVATE "${STB_INCLUDE}")
+target_include_directories(filament_bench SYSTEM PRIVATE "${FILAMENT}/include")
+target_link_libraries(filament_bench PRIVATE nlohmann_json::nlohmann_json glm::glm)
+file(GLOB libraries "${FILAMENT}/lib/arm64/*.a")
+list(FILTER libraries EXCLUDE REGEX "filamentapp|assimp|civetweb|viewer|filameshio|imagediff|libmatdbg|libibl.a")
+target_link_libraries(filament_bench PRIVATE ${libraries} "-framework Cocoa" "-framework Metal" "-framework QuartzCore" "-framework CoreVideo" "-framework IOKit" "-framework IOSurface" "-framework OpenGL")

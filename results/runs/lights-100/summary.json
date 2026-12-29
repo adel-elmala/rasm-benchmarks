@@ -1,0 +1,313 @@
+{
+ "rasm": {
+  "runs": [
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 253.8798828125,
+    "note": "no timers",
+    "processCpuMsPerFrame": 0.1722016666666669,
+    "threadCpuMsPerFrame": 0.07959631833333333,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 1.0571356250097355,
+    "memoryMiB": 1604.6108169555664,
+    "alike": 1.0,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 273.39111328125,
+    "note": "no timers",
+    "processCpuMsPerFrame": 0.17376833333333327,
+    "threadCpuMsPerFrame": 0.07922576333333334,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 1.0568107633541028,
+    "memoryMiB": 1604.0639419555664,
+    "alike": 1.0,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 261.404052734375,
+    "note": "no timers",
+    "processCpuMsPerFrame": 0.1724600000000002,
+    "threadCpuMsPerFrame": 0.07905132,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 1.0562561800082524,
+    "memoryMiB": 1594.2670211791992,
+    "alike": 1.0,
+    "again": 0
+   }
+  ],
+  "alike": 1.0
+ },
+ "filament": {
+  "runs": [
+   {
+    "engine": "Filament",
+    "frames": 600,
+    "loadMs": 619.617919921875,
+    "note": " beginFrame suggested to skip 604 times",
+    "processCpuMsPerFrame": 0.7809133333333329,
+    "threadCpuMsPerFrame": 0.07866236000000006,
+    "version": "1.82.0 (Metal)",
+    "wallMsPerFrame": 0.9921046533435584,
+    "memoryMiB": 1324.8140335083008,
+    "alike": 0.997,
+    "again": 0,
+    "gpuMs": 1.1338329999999999
+   },
+   {
+    "engine": "Filament",
+    "frames": 600,
+    "loadMs": 616.54296875,
+    "note": " beginFrame suggested to skip 604 times",
+    "processCpuMsPerFrame": 0.9302116666666665,
+    "threadCpuMsPerFrame": 0.09029090333333338,
+    "version": "1.82.0 (Metal)",
+    "wallMsPerFrame": 0.9963868066668511,
+    "memoryMiB": 1317.3921585083008,
+    "alike": 0.997,
+    "again": 0,
+    "gpuMs": 1.144584
+   },
+   {
+    "engine": "Filament",
+    "frames": 600,
+    "loadMs": 612.863037109375,
+    "note": " beginFrame suggested to skip 604 times",
+    "processCpuMsPerFrame": 0.5923483333333335,
+    "threadCpuMsPerFrame": 0.056872569999999976,
+    "version": "1.82.0 (Metal)",
+    "wallMsPerFrame": 0.9931212499986092,
+    "memoryMiB": 1317.0327835083008,
+    "alike": 0.997,
+    "again": 0,
+    "gpuMs": 1.11875
+   }
+  ],
+  "alike": 0.997
+ },
+ "godot": {
+  "runs": [
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 1105.00526953125,
+    "note": "103 draws, 262267 triangles, 0 in the shadow maps",
+    "processCpuMsPerFrame": 0.383333333333333,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 3.73651,
+    "memoryMiB": 1314.2828750610352,
+    "alike": 0.988,
+    "again": 0
+   },
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 1100.98795507812,
+    "note": "103 draws, 262267 triangles, 0 in the shadow maps",
+    "processCpuMsPerFrame": 0.383333333333333,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 3.720425,
+    "memoryMiB": 1312.9078521728516,
+    "alike": 0.988,
+    "again": 0
+   },
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 1105.1082734375,
+    "note": "103 draws, 262267 triangles, 0 in the shadow maps",
+    "processCpuMsPerFrame": 0.4,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 3.74309333333333,
+    "memoryMiB": 1312.5797500610352,
+    "alike": 0.988,
+    "again": 0
+   }
+  ],
+  "alike": 0.988
+ },
+ "bevy": {
+  "runs": [
+   {
+    "engine": "Bevy",
+    "frames": 600,
+    "loadMs": 397.1240234375,
+    "note": "103 meshes",
+    "processCpuMsPerFrame": 5.145734999999999,
+    "threadCpuMsPerFrame": 0.5224211799999999,
+    "version": "0.20.1 (wgpu, Metal)",
+    "wallMsPerFrame": 2.5599156949999995,
+    "memoryMiB": 1365.6579208374023,
+    "alike": 0.994,
+    "again": 0
+   },
+   {
+    "engine": "Bevy",
+    "frames": 600,
+    "loadMs": 397.39599609375,
+    "note": "103 meshes",
+    "processCpuMsPerFrame": 5.07178,
+    "threadCpuMsPerFrame": 0.5128075,
+    "version": "0.20.1 (wgpu, Metal)",
+    "wallMsPerFrame": 2.564865833333333,
+    "memoryMiB": 1385.376693725586,
+    "alike": 0.994,
+    "again": 0
+   },
+   {
+    "engine": "Bevy",
+    "frames": 600,
+    "loadMs": 405.630859375,
+    "note": "103 meshes",
+    "processCpuMsPerFrame": 5.073075,
+    "threadCpuMsPerFrame": 0.5052707633333333,
+    "version": "0.20.1 (wgpu, Metal)",
+    "wallMsPerFrame": 2.557951875,
+    "memoryMiB": 1375.017318725586,
+    "alike": 0.994,
+    "again": 0
+   }
+  ],
+  "alike": 0.994
+ },
+ "three": {
+  "runs": [
+   {
+    "engine": "three.js",
+    "version": "188 (WebGPU, Chrome/159.0.0.0)",
+    "note": "cascades 0, draws 20",
+    "frames": 600,
+    "wallMsPerFrame": 1.2506666666766009,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.09483333364129067,
+    "loadMs": 369.8999999910593,
+    "memoryMiB": 1943.951759338379,
+    "alike": 0.999,
+    "again": 0
+   },
+   {
+    "engine": "three.js",
+    "version": "188 (WebGPU, Chrome/159.0.0.0)",
+    "note": "cascades 0, draws 24",
+    "frames": 600,
+    "wallMsPerFrame": 1.2483333333333333,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.08966666698455811,
+    "loadMs": 373.6000000089407,
+    "memoryMiB": 1948.8262557983398,
+    "alike": 0.999,
+    "again": 0
+   },
+   {
+    "engine": "three.js",
+    "version": "188 (WebGPU, Chrome/159.0.0.0)",
+    "note": "cascades 0, draws 28",
+    "frames": 600,
+    "wallMsPerFrame": 1.2479999999950329,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.09116666659712791,
+    "loadMs": 373.5,
+    "memoryMiB": 1922.7327575683594,
+    "alike": 0.999,
+    "again": 0
+   }
+  ],
+  "alike": 0.999
+ },
+ "babylon": {
+  "runs": [
+   {
+    "engine": "Babylon.js",
+    "version": "9.40.0 (WebGPU)",
+    "note": "32 active meshes",
+    "frames": 600,
+    "wallMsPerFrame": 1.5526666666567326,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.3466666666418314,
+    "loadMs": 1608.2000000029802,
+    "memoryMiB": 1567.6387100219727,
+    "alike": 0.916,
+    "again": 0
+   },
+   {
+    "engine": "Babylon.js",
+    "version": "9.40.0 (WebGPU)",
+    "note": "32 active meshes",
+    "frames": 600,
+    "wallMsPerFrame": 1.5686666666716338,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.3576666670292616,
+    "loadMs": 1618.7000000029802,
+    "memoryMiB": 1480.7009811401367,
+    "alike": 0.916,
+    "again": 0
+   },
+   {
+    "engine": "Babylon.js",
+    "version": "9.40.0 (WebGPU)",
+    "note": "32 active meshes",
+    "frames": 600,
+    "wallMsPerFrame": 1.5533333333333332,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.35950000025331974,
+    "loadMs": 1624.2999999970198,
+    "memoryMiB": 1589.4512329101562,
+    "alike": 0.916,
+    "again": 0
+   }
+  ],
+  "alike": 0.916
+ },
+ "rasm-web": {
+  "runs": [
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 2990.7,
+    "note": "no timers",
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": null,
+    "version": "fce321c (WebGPU)",
+    "wallMsPerFrame": 1.7716666666666658,
+    "memoryMiB": 2606.7982330322266,
+    "alike": 1.0,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 3010.2,
+    "note": "no timers",
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": null,
+    "version": "fce321c (WebGPU)",
+    "wallMsPerFrame": 1.7725,
+    "memoryMiB": 2611.2201080322266,
+    "alike": 1.0,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 2994.9,
+    "note": "no timers",
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": null,
+    "version": "fce321c (WebGPU)",
+    "wallMsPerFrame": 1.7711666666666672,
+    "memoryMiB": 2612.235870361328,
+    "alike": 1.0,
+    "again": 0
+   }
+  ],
+  "alike": 1.0
+ }
+}

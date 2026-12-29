@@ -1,0 +1,1 @@
+{"engine": "Filament", "frames": 600, "gpuMs": [11.577584, 11.736125, 11.694334, 11.767334, 11.782209], "loadMs": 320.4970703125, "note": " beginFrame suggested to skip 604 times", "processCpuMsPerFrame": 12.604775, "threadCpuMsPerFrame": 4.503164235, "version": "1.82.0 (Metal)", "wallMsPerFrame": 11.158216596667966, "memoryMiB": 1269.2355880737305}

@@ -1,0 +1,401 @@
+{
+ "rasm": {
+  "runs": [
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 153.0419921875,
+    "note": "no timers",
+    "processCpuMsPerFrame": 1.4033983333333335,
+    "threadCpuMsPerFrame": 1.0922825683333335,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 2.5255917366594076,
+    "memoryMiB": 1168.766586303711,
+    "alike": 1.0,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 139.6171875,
+    "note": "no timers",
+    "processCpuMsPerFrame": 1.3193150000000002,
+    "threadCpuMsPerFrame": 1.0280771516666667,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 2.5184822233517963,
+    "memoryMiB": 1168.8446884155273,
+    "alike": 1.0,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 137.952880859375,
+    "note": "no timers",
+    "processCpuMsPerFrame": 1.3667533333333333,
+    "threadCpuMsPerFrame": 1.0607147233333332,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 2.5265365966657796,
+    "memoryMiB": 1168.329086303711,
+    "alike": 1.0,
+    "again": 0
+   }
+  ],
+  "alike": 1.0
+ },
+ "filament": {
+  "runs": [
+   {
+    "engine": "Filament",
+    "frames": 600,
+    "loadMs": 353.9873046875,
+    "note": " beginFrame suggested to skip 604 times",
+    "processCpuMsPerFrame": 9.696375000000002,
+    "threadCpuMsPerFrame": 1.6879638199999998,
+    "version": "1.82.0 (Metal)",
+    "wallMsPerFrame": 9.111272708326577,
+    "memoryMiB": 2075.7672958374023,
+    "alike": 0.987,
+    "again": 0,
+    "gpuMs": 11.778749999999999
+   },
+   {
+    "engine": "Filament",
+    "frames": 600,
+    "loadMs": 335.515869140625,
+    "note": " beginFrame suggested to skip 604 times",
+    "processCpuMsPerFrame": 9.632776666666665,
+    "threadCpuMsPerFrame": 1.6990179166666666,
+    "version": "1.82.0 (Metal)",
+    "wallMsPerFrame": 9.116480068340898,
+    "memoryMiB": 2068.689193725586,
+    "alike": 0.987,
+    "again": 0,
+    "gpuMs": 11.794958999999999
+   },
+   {
+    "engine": "Filament",
+    "frames": 600,
+    "loadMs": 319.290771484375,
+    "note": " beginFrame suggested to skip 604 times",
+    "processCpuMsPerFrame": 9.71919,
+    "threadCpuMsPerFrame": 1.7002979866666665,
+    "version": "1.82.0 (Metal)",
+    "wallMsPerFrame": 9.111297986681263,
+    "memoryMiB": 2079.0016708374023,
+    "alike": 0.987,
+    "again": 0,
+    "gpuMs": 11.763333999999999
+   }
+  ],
+  "alike": 0.987
+ },
+ "godot": {
+  "runs": [
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 532.268859375,
+    "note": "675 draws, 1409536 triangles, 903360 in the shadow maps",
+    "processCpuMsPerFrame": 2.36666666666667,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 2.10972833333333,
+    "memoryMiB": 912.3137130737305,
+    "alike": 0.973,
+    "again": 0
+   },
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 531.437755859375,
+    "note": "675 draws, 1409536 triangles, 903360 in the shadow maps",
+    "processCpuMsPerFrame": 2.36666666666667,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 2.110225,
+    "memoryMiB": 909.9699859619141,
+    "alike": 0.973,
+    "again": 0
+   },
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 531.75312890625,
+    "note": "675 draws, 1409536 triangles, 903360 in the shadow maps",
+    "processCpuMsPerFrame": 2.38333333333333,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 2.11032666666667,
+    "memoryMiB": 910.2356567382812,
+    "alike": 0.973,
+    "again": 0
+   }
+  ],
+  "alike": 0.973
+ },
+ "bevy": {
+  "runs": [
+   {
+    "engine": "Bevy",
+    "frames": 600,
+    "loadMs": 380.237060546875,
+    "note": "10000 meshes",
+    "processCpuMsPerFrame": 6.9884949999999995,
+    "threadCpuMsPerFrame": 0.48365208333333326,
+    "version": "0.20.1 (wgpu, Metal)",
+    "wallMsPerFrame": 5.74578514,
+    "memoryMiB": 1373.1730651855469,
+    "alike": 0.985,
+    "again": 0
+   },
+   {
+    "engine": "Bevy",
+    "frames": 600,
+    "loadMs": 382.319091796875,
+    "note": "10000 meshes",
+    "processCpuMsPerFrame": 7.0476616666666665,
+    "threadCpuMsPerFrame": 0.4942387499999999,
+    "version": "0.20.1 (wgpu, Metal)",
+    "wallMsPerFrame": 5.7629715966666675,
+    "memoryMiB": 1374.4386901855469,
+    "alike": 0.985,
+    "again": 0
+   },
+   {
+    "engine": "Bevy",
+    "frames": 600,
+    "loadMs": 353.413818359375,
+    "note": "10000 meshes",
+    "processCpuMsPerFrame": 7.054481666666667,
+    "threadCpuMsPerFrame": 0.4965209733333333,
+    "version": "0.20.1 (wgpu, Metal)",
+    "wallMsPerFrame": 5.757688611666667,
+    "memoryMiB": 1344.9386672973633,
+    "alike": 0.985,
+    "again": 0
+   }
+  ],
+  "alike": 0.985
+ },
+ "three": {
+  "runs": [
+   {
+    "engine": "three.js",
+    "version": "188 (WebGPU, Chrome/159.0.0.0)",
+    "note": "cascades 4, draws 0",
+    "frames": 600,
+    "wallMsPerFrame": 10.553833333328367,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.30466666695972283,
+    "loadMs": 343.70000000298023,
+    "memoryMiB": 1459.999870300293,
+    "alike": 0.952,
+    "again": 0
+   },
+   {
+    "engine": "three.js",
+    "version": "188 (WebGPU, Chrome/159.0.0.0)",
+    "note": "cascades 4, draws 0",
+    "frames": 600,
+    "wallMsPerFrame": 10.532666666656732,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.3036666666219632,
+    "loadMs": 344.70000000298023,
+    "memoryMiB": 1452.3750076293945,
+    "alike": 0.952,
+    "again": 0
+   },
+   {
+    "engine": "three.js",
+    "version": "188 (WebGPU, Chrome/159.0.0.0)",
+    "note": "cascades 4, draws 0",
+    "frames": 600,
+    "wallMsPerFrame": 10.568666666646799,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 0.3038333330800136,
+    "loadMs": 337.8999999910593,
+    "memoryMiB": 1440.684555053711,
+    "alike": 0.952,
+    "again": 0
+   }
+  ],
+  "alike": 0.952
+ },
+ "babylon": {
+  "runs": [
+   {
+    "engine": "Babylon.js",
+    "version": "9.40.0 (WebGPU)",
+    "note": "0 active meshes",
+    "frames": 600,
+    "wallMsPerFrame": 13.475833333333334,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 1.5616666664679846,
+    "loadMs": 1649,
+    "memoryMiB": 1876.890609741211,
+    "alike": 0.975,
+    "again": 0
+   },
+   {
+    "engine": "Babylon.js",
+    "version": "9.40.0 (WebGPU)",
+    "note": "0 active meshes",
+    "frames": 600,
+    "wallMsPerFrame": 13.460166666681568,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 1.5718333331247172,
+    "loadMs": 1667.5999999940395,
+    "memoryMiB": 1882.1719055175781,
+    "alike": 0.975,
+    "again": 0
+   },
+   {
+    "engine": "Babylon.js",
+    "version": "9.40.0 (WebGPU)",
+    "note": "0 active meshes",
+    "frames": 600,
+    "wallMsPerFrame": 13.471500000009934,
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": 1.570999999890725,
+    "loadMs": 1667.7000000029802,
+    "memoryMiB": 1893.1409530639648,
+    "alike": 0.975,
+    "again": 0
+   }
+  ],
+  "alike": 0.975
+ },
+ "rasm-web": {
+  "runs": [
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 1309.2,
+    "note": "no timers",
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": null,
+    "version": "fce321c (WebGPU)",
+    "wallMsPerFrame": 4.053833333333333,
+    "memoryMiB": 1926.2193756103516,
+    "alike": 1.0,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 1313.2,
+    "note": "no timers",
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": null,
+    "version": "fce321c (WebGPU)",
+    "wallMsPerFrame": 4.096333333333333,
+    "memoryMiB": 1930.4695129394531,
+    "alike": 1.0,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 1326.6,
+    "note": "no timers",
+    "processCpuMsPerFrame": null,
+    "threadCpuMsPerFrame": null,
+    "version": "fce321c (WebGPU)",
+    "wallMsPerFrame": 4.051500000000001,
+    "memoryMiB": 1935.907081604004,
+    "alike": 1.0,
+    "again": 0
+   }
+  ],
+  "alike": 1.0
+ },
+ "rasm-nolods": {
+  "runs": [
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 140.707275390625,
+    "note": "no LODs no timers",
+    "processCpuMsPerFrame": 0.3166766666666667,
+    "threadCpuMsPerFrame": 0.15984395833333334,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 4.060917916670442,
+    "memoryMiB": 1189.329086303711,
+    "alike": 0.999,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 137.955078125,
+    "note": "no LODs no timers",
+    "processCpuMsPerFrame": 0.3130666666666666,
+    "threadCpuMsPerFrame": 0.15802673666666667,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 4.05964027668039,
+    "memoryMiB": 1190.3290634155273,
+    "alike": 0.999,
+    "again": 0
+   },
+   {
+    "engine": "RASM",
+    "frames": 600,
+    "loadMs": 137.387939453125,
+    "note": "no LODs no timers",
+    "processCpuMsPerFrame": 0.31654666666666664,
+    "threadCpuMsPerFrame": 0.15931972166666666,
+    "version": "0.3.0 (Metal 4)",
+    "wallMsPerFrame": 4.061180833329757,
+    "memoryMiB": 1184.688461303711,
+    "alike": 0.999,
+    "again": 0
+   }
+  ],
+  "alike": 0.999
+ },
+ "godot-nolods": {
+  "runs": [
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 529.771826171875,
+    "note": "472 draws, 9634816 triangles, 5023744 in the shadow maps",
+    "processCpuMsPerFrame": 3.2,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 4.94152833333333,
+    "memoryMiB": 1204.3293838500977,
+    "alike": 0.973,
+    "again": 0
+   },
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 530.1731640625,
+    "note": "472 draws, 9634816 triangles, 5023744 in the shadow maps",
+    "processCpuMsPerFrame": 3.2,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 4.94237166666667,
+    "memoryMiB": 1204.8762588500977,
+    "alike": 0.973,
+    "again": 0
+   },
+   {
+    "engine": "Godot",
+    "frames": 600.0,
+    "loadMs": 513.466994140625,
+    "note": "472 draws, 9634816 triangles, 5023744 in the shadow maps",
+    "processCpuMsPerFrame": 3.23333333333333,
+    "threadCpuMsPerFrame": null,
+    "version": "4.8-stable (official) (metal)",
+    "wallMsPerFrame": 4.94366166666667,
+    "memoryMiB": 1203.344985961914,
+    "alike": 0.973,
+    "again": 0
+   }
+  ],
+  "alike": 0.973
+ }
+}

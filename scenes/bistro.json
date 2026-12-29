@@ -1,0 +1,92 @@
+{
+ "name": "bistro",
+ "model": "models/Bistro/Bistro.gltf",
+ "environment": "models/venice_sunset_2k.hdr",
+ "environmentIntensity": 1.0,
+ "width": 1920,
+ "height": 1080,
+ "fovY": 60,
+ "near": 0.1,
+ "far": 1000,
+ "sun": {
+  "direction": [
+   0.236,
+   -0.93,
+   -0.281
+  ],
+  "color": [
+   1.0,
+   0.85,
+   0.7
+  ],
+  "intensity": 6.0
+ },
+ "shadow": {
+  "cascades": 4,
+  "size": 2048,
+  "distance": 100
+ },
+ "camera": [
+  {
+   "eye": [
+    -26.4,
+    3.16,
+    11.17
+   ],
+   "target": [
+    -7.244936846985404,
+    2.8,
+    16.886
+   ]
+  },
+  {
+   "eye": [
+    -20.65348105409562,
+    3.16,
+    12.8848
+   ],
+   "target": [
+    -1.4984179010810266,
+    2.8,
+    18.6008
+   ]
+  },
+  {
+   "eye": [
+    -14.906962108191243,
+    3.16,
+    14.599599999999999
+   ],
+   "target": [
+    4.2481010448233505,
+    2.8,
+    20.3156
+   ]
+  },
+  {
+   "eye": [
+    -9.160443162286864,
+    4.16,
+    16.3144
+   ],
+   "target": [
+    9.994619990727728,
+    2.8,
+    22.0304
+   ]
+  }
+ ],
+ "warmupFrames": 100,
+ "frames": 600,
+ "pictures": [
+  0.0,
+  0.4,
+  1.0
+ ],
+ "rasmPools": {
+  "vertices": 8388608,
+  "indices": 67108864,
+  "meshlets": 1048576,
+  "meshletData": 134217728
+ }
+}

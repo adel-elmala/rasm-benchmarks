@@ -1,0 +1,55 @@
+<!doctype html><meta charset="utf-8"><title>RASM</title>
+<style>body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id="canvas" width="1920" height="1080"></canvas>
+<script type="module">
+// Fetches the scene's files into the program's file system, runs it, and posts what it wrote.
+import { fail, params, post, readScene } from '../web.js';
+const errors = [];
+const get = async (path) => {
+	const response = await fetch('/' + path);
+	if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
+	return new Uint8Array(await response.arrayBuffer());
+};
+const files = new Map();
+const add = async (path) => { if (path && !files.has(path)) { files.set(path, null); files.set(path, await get(path)); } };
+const addModel = async (path) => {
+	if (!path) return;
+	await add(path);
+	const gltf = JSON.parse(new TextDecoder().decode(path.endsWith('.glb') ? files.get(path).subarray(20, 20 + new DataView(files.get(path).buffer).getUint32(12, true)) : files.get(path)));
+	const folder = path.slice(0, path.lastIndexOf('/') + 1);
+	await Promise.all([...(gltf.buffers || []), ...(gltf.images || [])].map((part) => part.uri).filter((uri) => uri && !uri.startsWith('data:')).map((uri) => add(folder + decodeURIComponent(uri))));
+};
+try {
+	const scene = await readScene();
+	await Promise.all([add(params.get('scene')), add(scene.environment), add(scene.points), addModel(scene.copiedModel || (scene.places ? '' : scene.model))]);
+	if (scene.places) {
+		await add(scene.places + '/places.json');
+		const shapes = Math.max(...JSON.parse(new TextDecoder().decode(files.get(scene.places + '/places.json'))).map((place) => place[0])) + 1;
+		await Promise.all(Array.from({ length: shapes }, (_, i) => addModel(`${scene.places}/mesh${i}.gltf`)));
+	}
+	const pack = await get('build-web/shaders.wgsl.rpak');
+	const log = (text) => { console.log(text); if (/\[(error|critical)\]/.test(text)) errors.push(text); };
+	window.Module = {
+		arguments: ['/root', '/root/' + params.get('scene'), '/out', '--no-timers', ...(params.has('density') ? ['--density', params.get('density')] : [])],
+		print: log, printErr: log, onAbort: (why) => fail(why),
+		preRun: [() => {
+			const FS = Module.FS;
+			FS.mkdirTree('/out');
+			FS.writeFile('/shaders.wgsl.rpak', pack, { canOwn: true });
+			for (const [path, bytes] of files) { FS.mkdirTree('/root/' + path.slice(0, path.lastIndexOf('/') + 1)); FS.writeFile('/root/' + path, bytes, { canOwn: true }); }
+			files.clear();
+		}],
+		onExit: async (code) => {
+			if (code !== 0 || errors.length) return fail(errors[0] || `exit code ${code}`);
+			// The page cannot tell a frame's work from its waits, so it has no CPU time.
+			const result = JSON.parse(Module.FS.readFile('/out/result.json', { encoding: 'utf8' }));
+			await post('result.json', JSON.stringify({ ...result, processCpuMsPerFrame: null, threadCpuMsPerFrame: null, loadMs: result.loadMs }));
+			for (const p of [0, 1, 2]) await post(`picture${p}.png`, Module.FS.readFile(`/out/picture${p}.png`));
+			await post('done', '');
+		},
+	};
+	const script = document.createElement('script');
+	script.src = '/build-web/rasm_bench.js';
+	document.body.append(script);
+} catch (error) { fail(error); }
+</script>
