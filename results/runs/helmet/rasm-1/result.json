@@ -1,1 +1,1 @@
-{"engine": "RASM", "frames": 1200, "gpuMs": [], "loadMs": 244.121826171875, "note": "no timers", "processCpuMsPerFrame": 0.1903658333333332, "threadCpuMsPerFrame": 0.058705277499999986, "version": "0.3.0 (Metal 4)", "wallMsPerFrame": 0.6164900341629982, "memoryMiB": 1801.6108856201172}
+{"engine": "RASM", "frames": 1200, "gpuMs": [], "loadMs": 244.60302734375, "note": "no timers", "processCpuMsPerFrame": 0.16347166666666663, "threadCpuMsPerFrame": 0.04900798583333332, "version": "0.3.0 (Metal 4)", "wallMsPerFrame": 0.5276292358338833, "memoryMiB": 1793.2515106201172}

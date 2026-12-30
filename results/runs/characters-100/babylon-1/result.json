@@ -1,1 +1,1 @@
-{"engine": "Babylon.js", "version": "9.40.0 (WebGPU)", "note": "200 active meshes", "frames": 600, "gpuMs": [], "wallMsPerFrame": 4.568333333333333, "processCpuMsPerFrame": null, "threadCpuMsPerFrame": 4.096499999662241, "loadMs": 1565.2999999970198, "memoryMiB": 1226.825798034668}
+{"engine": "Babylon.js", "version": "9.40.0 (WebGPU)", "note": "200 active meshes", "frames": 600, "gpuMs": [], "wallMsPerFrame": 4.506499999997517, "processCpuMsPerFrame": null, "threadCpuMsPerFrame": 4.150666666751107, "loadMs": 1650.4000000022352, "memoryMiB": 1216.950180053711}

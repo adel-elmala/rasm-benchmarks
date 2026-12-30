@@ -1,1 +1,1 @@
-{"engine": "three.js", "version": "188 (WebGPU, Chrome/159.0.0.0)", "note": "cascades 4, draws 0", "frames": 600, "gpuMs": [], "wallMsPerFrame": 13.2393333333234, "processCpuMsPerFrame": null, "threadCpuMsPerFrame": 13.1285000000149, "loadMs": 576.5, "memoryMiB": 2882.6546783447266}
+{"engine": "three.js", "version": "188 (WebGPU, Chrome/159.0.0.0)", "note": "cascades 4, draws 0", "frames": 600, "gpuMs": [], "wallMsPerFrame": 12.9875, "processCpuMsPerFrame": null, "threadCpuMsPerFrame": 12.878833333421499, "loadMs": 564.5999999977648, "memoryMiB": 2565.357551574707}

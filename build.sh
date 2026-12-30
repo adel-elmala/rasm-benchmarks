@@ -3,7 +3,7 @@
 # Needs VCPKG_ROOT, cargo, and EMSDK (the folder of Emscripten 7, for RASM in Chrome). fetch.py and make_scenes.py run first.
 set -e
 cd "$(dirname "$0")"
-commit=${RASM_COMMIT:-fce321c83b3df7d4c79b2d1b18d2bf2e849064ab}
+commit=${RASM_COMMIT:-a011472eefbf834972efaf784b5fa74772a9cb90}
 root=$PWD; source=$root/engines/rasm-source
 if [ ! -d "$source" ]; then git clone --quiet https://github.com/adel-elmala/rasm.git "$source"; fi
 git -C "$source" fetch --quiet origin
