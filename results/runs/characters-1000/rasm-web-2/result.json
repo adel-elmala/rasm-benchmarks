@@ -1,1 +1,1 @@
-{"engine": "RASM", "frames": 600, "gpuMs": [], "loadMs": 1199.7, "note": "no timers", "processCpuMsPerFrame": null, "threadCpuMsPerFrame": null, "version": "fce321c (WebGPU)", "wallMsPerFrame": 4.510333333333333, "memoryMiB": 3305.7976150512695}
+{"engine": "RASM", "frames": 600, "gpuMs": [], "loadMs": 1228, "note": "no timers", "processCpuMsPerFrame": null, "threadCpuMsPerFrame": null, "version": "a011472 (WebGPU)", "wallMsPerFrame": 4.582333333333334, "memoryMiB": 3306.9222259521484}

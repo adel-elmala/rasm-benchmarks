@@ -1,1 +1,1 @@
-{"engine": "Bevy", "frames": 600, "gpuMs": [], "loadMs": 455.250732421875, "note": "103 meshes", "processCpuMsPerFrame": 3.982641666666667, "threadCpuMsPerFrame": 0.4472386116666667, "version": "0.20.1 (wgpu, Metal)", "wallMsPerFrame": 16.201231875, "memoryMiB": 1367.7517395019531}
+{"engine": "Bevy", "frames": 600, "gpuMs": [], "loadMs": 418.39306640625, "note": "103 meshes", "processCpuMsPerFrame": 4.003591666666666, "threadCpuMsPerFrame": 0.45588486, "version": "0.20.1 (wgpu, Metal)", "wallMsPerFrame": 16.44288020833333, "memoryMiB": 1387.2672729492188}
